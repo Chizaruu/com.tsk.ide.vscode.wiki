@@ -1,5 +1,3 @@
-# Code Editor Package for Visual Studio Code
-
 ## [1.3.2] - 2023-04-05
 
 - Removed koalafied Microsoft.Unity.Analyzers dll
