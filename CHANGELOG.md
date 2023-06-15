@@ -1,3 +1,18 @@
+## [1.4.2] - 2023-06-13
+
+- Restrict Shell Compatibility for Project Generation's Dotnet Build (Mac/Linux)
+
+## [1.4.1] - 2023-06-05
+
+- Added .jslib to default extensions for VSCode.
+- Refactored configuration defaults and removed redundant options from omnisharp.json. - Thanks @ershn
+- Added support for renaming methods and classes using Omnisharp.
+- Updated settings.json to correctly utilize useModernNet, sdkIncludePrereleases, and organizeImportsOnFormat.
+
+## [1.4.0] - 2023-06-04
+
+- Refactored code to improve platform compatibility
+
 ## [1.3.9] - 2023-05-18
 
 - .csproj files are separated into their own folders within a main folder called "CSProjFolders" - Thanks @frarees
