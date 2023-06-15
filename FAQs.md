@@ -1,1 +1,1 @@
-Ask more questions.
+Ask more questions in [discussions](https://github.com/Chizaruu/com.tsk.ide.vscode/discussions).
