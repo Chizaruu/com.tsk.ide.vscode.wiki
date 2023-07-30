@@ -1,3 +1,7 @@
+## [1.4.3] - 2023-07-29
+
+-   Fix possible deadlock caused by not reading stdout
+
 ## [1.4.2] - 2023-06-13
 
 - Restrict Shell Compatibility for Project Generation's Dotnet Build (Mac/Linux)
