@@ -1,3 +1,7 @@
+## [1.4.6] - 2023-08-06
+
+-   Added ignore IDE0051 to .editorconfig default configuration
+
 ## [1.4.4] - 2023-08-02
 
 -   Fix the asmdef name to not conflict with the official package - Thanks @mifreundorfer
